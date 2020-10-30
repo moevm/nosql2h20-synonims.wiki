@@ -1,0 +1,1 @@
+![](https://github.com/moevm/nosql2h20-synonims/blob/master/Use%20Case%20%2B%20Mockup/Mock_up.png)
