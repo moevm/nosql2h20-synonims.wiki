@@ -39,11 +39,27 @@ NoSQL
 ----------------------
 * Добавление нового слова
 
-`CREATE (n:Word {id: 1, word: "hello"})`
+```
+CREATE (n:Word {id: 1, word: "hello"})
+```
 
 * Создание связи
 
-```MATCH (a:Word),(b:Word)
+```
+MATCH (a:Word),(b:Word)
 WHERE a.id = '...' AND b.id = '...'
 CREATE (a)-[r:synonym]-(b)
-RETURN type(r)```
+RETURN type(r)
+```
+
+* Поиск всех антонимов для слова
+```
+MATCH (:Word {word: "hello"})-[:antonym]-(antonym:Word)
+RETURN antonym.word 
+```
+SQL модель
+==========
+
+Графическое представление
+-------
+![](https://github.com/moevm/nosql2h20-synonims/blob/Second-step/Data%20model/sql_diag.jpg)
