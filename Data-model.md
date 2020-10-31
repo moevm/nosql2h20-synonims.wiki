@@ -63,3 +63,14 @@ SQL модель
 Графическое представление
 -------
 ![](https://github.com/moevm/nosql2h20-synonims/blob/Second-step/Data%20model/sql_diag.jpg)
+
+Описание сущностей и типов данных
+--------
+**Таблица word:**
+* id - тип Int: 4 Byte.
+* Слово/word - строковый тип String. Средняя длина b символов.
+
+**Таблица connection:**
+* word1_id - тип Int: 4 Byte.
+* word2_id - тип Int: 4 Byte.
+* тип/type - строковый тип String. Средняя длина k символов.
